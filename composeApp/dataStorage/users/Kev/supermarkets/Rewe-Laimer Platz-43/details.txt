@@ -1,0 +1,30 @@
+{
+ "id": "6d7b02fd-adfe-446b-b227-d1975f002297",
+ "name": "Rewe",
+ "polygonWithDpsAsString": {
+  "id": "6e762b74-a700-48fd-a10d-52590c0b0a41",
+  "pointsWithDpsAsString": [
+   {
+    "x": "41.0.dp",
+    "y": "63.0.dp"
+   },
+   {
+    "x": "325.0.dp",
+    "y": "49.0.dp"
+   },
+   {
+    "x": "343.0.dp",
+    "y": "404.0.dp"
+   },
+   {
+    "x": "52.0.dp",
+    "y": "405.0.dp"
+   }
+  ]
+ },
+ "street": "Laimer Platz",
+ "streetNumber": "43",
+ "city": "München",
+ "postalCode": "86545",
+ "note": "2 Etagen und rießig"
+}

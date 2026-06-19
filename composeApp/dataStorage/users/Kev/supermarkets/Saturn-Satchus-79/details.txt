@@ -1,0 +1,30 @@
+{
+ "id": "19653e32-04df-4746-9d02-51cc9c38f8d4",
+ "name": "Saturn",
+ "polygonWithDpsAsString": {
+  "id": "f960db5a-b0a4-4469-8358-6ca3498a7fc1",
+  "pointsWithDpsAsString": [
+   {
+    "x": "32.0.dp",
+    "y": "502.0.dp"
+   },
+   {
+    "x": "35.0.dp",
+    "y": "46.0.dp"
+   },
+   {
+    "x": "331.0.dp",
+    "y": "46.0.dp"
+   },
+   {
+    "x": "352.0.dp",
+    "y": "491.0.dp"
+   }
+  ]
+ },
+ "street": "Satchus",
+ "streetNumber": "79",
+ "city": "München",
+ "postalCode": "89766",
+ "note": "3 Etagen"
+}

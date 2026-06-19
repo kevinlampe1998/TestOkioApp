@@ -1,0 +1,34 @@
+{
+ "id": "443b485a-b365-4e2d-a8e9-322805adef6e",
+ "name": "Rewe",
+ "polygonWithDpsAsString": {
+  "id": "41c2856a-cdc0-46ee-a80f-69f266c1fc5a",
+  "pointsWithDpsAsString": [
+   {
+    "x": "145.0.dp",
+    "y": "435.0.dp"
+   },
+   {
+    "x": "53.0.dp",
+    "y": "370.0.dp"
+   },
+   {
+    "x": "43.0.dp",
+    "y": "38.0.dp"
+   },
+   {
+    "x": "326.0.dp",
+    "y": "46.0.dp"
+   },
+   {
+    "x": "316.0.dp",
+    "y": "433.0.dp"
+   }
+  ]
+ },
+ "street": "Rotkreuzplatz",
+ "streetNumber": "23",
+ "city": "München",
+ "postalCode": "86754",
+ "note": "sdfa"
+}

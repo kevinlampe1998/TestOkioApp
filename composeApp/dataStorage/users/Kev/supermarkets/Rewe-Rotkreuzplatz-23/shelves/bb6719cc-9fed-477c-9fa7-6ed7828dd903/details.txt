@@ -1,0 +1,8 @@
+{
+ "id": "bb6719cc-9fed-477c-9fa7-6ed7828dd903",
+ "polygon": {
+  "id": "fd94a79e-c223-42b9-b8d6-53d129bfd809",
+  "pointsWithDpsAsString": []
+ },
+ "color": "Color(0.043137256, 0.16470589, 0.2901961, 1.0, sRGB IEC61966-2.1)"
+}

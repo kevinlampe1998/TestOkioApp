@@ -1,0 +1,13 @@
+{
+ "id": "25f80a08-e5be-4d41-9548-e8b097c8e888",
+ "name": "A-Test-Fastest-Way",
+ "polygonWithDpsAsString": {
+  "id": "4f8322b3-ed1a-466b-9733-003335598960",
+  "pointsWithDpsAsString": []
+ },
+ "street": "strExample",
+ "streetNumber": "123",
+ "city": "muc",
+ "postalCode": "81541",
+ "note": "wertzuiop"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "76a79f92-9ce8-4782-a427-d03e342ec37b",
+ "name": "Test-A",
+ "polygonWithDpsAsString": {
+  "id": "3f1faebf-ae43-4222-99cf-7e5836c2732b",
+  "pointsWithDpsAsString": [
+   {
+    "x": "51.0.dp",
+    "y": "41.0.dp"
+   },
+   {
+    "x": "41.0.dp",
+    "y": "471.0.dp"
+   },
+   {
+    "x": "365.0.dp",
+    "y": "466.0.dp"
+   },
+   {
+    "x": "371.0.dp",
+    "y": "51.0.dp"
+   }
+  ]
+ },
+ "street": "test-a",
+ "streetNumber": "street-a",
+ "city": "city-a",
+ "postalCode": "81234",
+ "note": "test-a"
+}

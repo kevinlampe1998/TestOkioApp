@@ -1,0 +1,46 @@
+{
+ "id": "9eea2e95-ba95-4d56-8068-734d962c8819",
+ "name": "Edeka",
+ "polygonWithDpsAsString": {
+  "id": "00000000-0000-0000-0000-000000000000",
+  "pointsWithDpsAsString": [
+   {
+    "x": "129.0.dp",
+    "y": "403.0.dp"
+   },
+   {
+    "x": "71.0.dp",
+    "y": "241.0.dp"
+   },
+   {
+    "x": "248.0.dp",
+    "y": "117.0.dp"
+   },
+   {
+    "x": "364.0.dp",
+    "y": "320.0.dp"
+   },
+   {
+    "x": "280.0.dp",
+    "y": "470.0.dp"
+   },
+   {
+    "x": "175.0.dp",
+    "y": "488.0.dp"
+   },
+   {
+    "x": "85.0.dp",
+    "y": "480.0.dp"
+   },
+   {
+    "x": "87.0.dp",
+    "y": "399.0.dp"
+   }
+  ]
+ },
+ "street": "Höllriegelskreuth",
+ "streetNumber": "10",
+ "city": "München",
+ "postalCode": "8000",
+ "note": "Rießiger Edeka"
+}

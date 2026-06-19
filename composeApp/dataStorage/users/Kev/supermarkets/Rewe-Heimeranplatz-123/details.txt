@@ -1,0 +1,30 @@
+{
+ "id": "715a4224-4f10-4bcd-a24f-a00d28e66eb5",
+ "name": "Rewe",
+ "polygonWithDpsAsString": {
+  "id": "edd9d782-871b-4ddc-a99f-2c12d185720d",
+  "pointsWithDpsAsString": [
+   {
+    "x": "65.0.dp",
+    "y": "330.0.dp"
+   },
+   {
+    "x": "84.04272.dp",
+    "y": "124.88252.dp"
+   },
+   {
+    "x": "321.0.dp",
+    "y": "118.0.dp"
+   },
+   {
+    "x": "341.0.dp",
+    "y": "380.0.dp"
+   }
+  ]
+ },
+ "street": "Heimeranplatz",
+ "streetNumber": "123",
+ "city": "Münich",
+ "postalCode": "80000",
+ "note": "asdf"
+}

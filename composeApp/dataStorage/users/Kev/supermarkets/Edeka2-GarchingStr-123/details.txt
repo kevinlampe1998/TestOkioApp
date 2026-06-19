@@ -1,0 +1,30 @@
+{
+ "id": "3342274e-059c-4615-a343-1b42c0543935",
+ "name": "Edeka2",
+ "polygonWithDpsAsString": {
+  "id": "a3ef337d-87ac-4bcf-9896-f5eb2f48ff22",
+  "pointsWithDpsAsString": [
+   {
+    "x": "41.0.dp",
+    "y": "157.0.dp"
+   },
+   {
+    "x": "43.0.dp",
+    "y": "439.0.dp"
+   },
+   {
+    "x": "356.0.dp",
+    "y": "437.0.dp"
+   },
+   {
+    "x": "368.0.dp",
+    "y": "112.0.dp"
+   }
+  ]
+ },
+ "street": "GarchingStr",
+ "streetNumber": "123",
+ "city": "Grafin b muc",
+ "postalCode": "87456",
+ "note": "abc"
+}

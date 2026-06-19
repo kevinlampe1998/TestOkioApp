@@ -1,0 +1,50 @@
+{
+ "id": "ac3425ef-3512-42cb-831e-a26be89ee354",
+ "name": "Asiatischer Supermarket",
+ "polygonWithDpsAsString": {
+  "id": "00000000-0000-0000-0000-000000000000",
+  "pointsWithDpsAsString": [
+   {
+    "x": "81.0.dp",
+    "y": "410.0.dp"
+   },
+   {
+    "x": "95.0.dp",
+    "y": "304.0.dp"
+   },
+   {
+    "x": "39.0.dp",
+    "y": "251.0.dp"
+   },
+   {
+    "x": "101.0.dp",
+    "y": "138.0.dp"
+   },
+   {
+    "x": "307.0.dp",
+    "y": "146.0.dp"
+   },
+   {
+    "x": "305.0.dp",
+    "y": "408.0.dp"
+   },
+   {
+    "x": "191.0.dp",
+    "y": "421.0.dp"
+   },
+   {
+    "x": "174.0.dp",
+    "y": "482.0.dp"
+   },
+   {
+    "x": "94.0.dp",
+    "y": "468.0.dp"
+   }
+  ]
+ },
+ "street": "Rosenheimerplatz",
+ "streetNumber": "200",
+ "city": "München",
+ "postalCode": "89076",
+ "note": "cool"
+}

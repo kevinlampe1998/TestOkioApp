@@ -1,0 +1,54 @@
+{
+ "id": "00ca5700-891a-419b-a9d0-11292327ddf0",
+ "name": "Rewe",
+ "polygonWithDpsAsString": {
+  "id": "a61ebf64-a44a-43de-974e-4851fa2070f1",
+  "pointsWithDpsAsString": [
+   {
+    "x": "208.0.dp",
+    "y": "480.0.dp"
+   },
+   {
+    "x": "204.0.dp",
+    "y": "416.0.dp"
+   },
+   {
+    "x": "38.0.dp",
+    "y": "401.0.dp"
+   },
+   {
+    "x": "17.0.dp",
+    "y": "8.0.dp"
+   },
+   {
+    "x": "322.0.dp",
+    "y": "15.0.dp"
+   },
+   {
+    "x": "317.0.dp",
+    "y": "245.0.dp"
+   },
+   {
+    "x": "381.0.dp",
+    "y": "249.0.dp"
+   },
+   {
+    "x": "375.0.dp",
+    "y": "406.0.dp"
+   },
+   {
+    "x": "294.0.dp",
+    "y": "413.0.dp"
+   },
+   {
+    "x": "288.0.dp",
+    "y": "482.0.dp"
+   }
+  ]
+ },
+ "street": "Berufsschule",
+ "streetNumber": "Freisinger Beispiel Straße",
+ "city": "Freising MUC",
+ "postalCode": "89999",
+ "note": "ist gut"
+}

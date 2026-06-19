@@ -1,0 +1,38 @@
+{
+ "id": "03273c0e-6858-4ac9-9381-6665c97d0e29",
+ "name": "Obletter",
+ "polygonWithDpsAsString": {
+  "id": "a6ea7467-eb35-4990-befb-0a9e206e496d",
+  "pointsWithDpsAsString": [
+   {
+    "x": "163.0.dp",
+    "y": "421.875.dp"
+   },
+   {
+    "x": "75.0.dp",
+    "y": "290.875.dp"
+   },
+   {
+    "x": "128.0.dp",
+    "y": "167.875.dp"
+   },
+   {
+    "x": "240.0.dp",
+    "y": "135.875.dp"
+   },
+   {
+    "x": "302.0.dp",
+    "y": "233.875.dp"
+   },
+   {
+    "x": "315.0.dp",
+    "y": "382.875.dp"
+   }
+  ]
+ },
+ "street": "Stachus",
+ "streetNumber": "10",
+ "city": "München",
+ "postalCode": "8000",
+ "note": "Coole Spiele für Kinder"
+}

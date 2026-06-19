@@ -1,0 +1,13 @@
+{
+ "id": "00000000-0000-0000-0000-000000000000",
+ "name": "test",
+ "polygonWithDpsAsString": {
+  "id": "00000000-0000-0000-0000-000000000000",
+  "pointsWithDpsAsString": []
+ },
+ "street": "testStr",
+ "streetNumber": "123",
+ "city": "testCity",
+ "postalCode": "12345",
+ "note": "testNote"
+}

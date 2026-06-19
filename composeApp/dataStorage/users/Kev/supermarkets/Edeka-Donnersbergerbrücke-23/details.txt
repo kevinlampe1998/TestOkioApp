@@ -1,0 +1,42 @@
+{
+ "id": "5eece9b2-fa7c-4dec-a119-26be94f0a79e",
+ "name": "Edeka",
+ "polygonWithDpsAsString": {
+  "id": "9905eb4f-f5f2-4906-a7fa-4f9287c60930",
+  "pointsWithDpsAsString": [
+   {
+    "x": "113.96047.dp",
+    "y": "407.8814.dp"
+   },
+   {
+    "x": "78.90457.dp",
+    "y": "278.7696.dp"
+   },
+   {
+    "x": "70.90457.dp",
+    "y": "131.76962.dp"
+   },
+   {
+    "x": "243.90456.dp",
+    "y": "148.7696.dp"
+   },
+   {
+    "x": "363.90457.dp",
+    "y": "255.76959.dp"
+   },
+   {
+    "x": "338.90457.dp",
+    "y": "343.7696.dp"
+   },
+   {
+    "x": "266.96048.dp",
+    "y": "374.8814.dp"
+   }
+  ]
+ },
+ "street": "Donnersbergerbrücke",
+ "streetNumber": "23",
+ "city": "München",
+ "postalCode": "89324",
+ "note": "Direkt am S-Bahn-Halt"
+}

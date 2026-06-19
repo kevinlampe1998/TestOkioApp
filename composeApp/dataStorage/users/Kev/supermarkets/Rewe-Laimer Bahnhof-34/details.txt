@@ -1,0 +1,38 @@
+{
+ "id": "3f347b3a-c42e-4f0f-9e74-cf9b17c9fbc6",
+ "name": "Rewe",
+ "polygonWithDpsAsString": {
+  "id": "be409cc0-23af-4a5d-a344-7b243f533c71",
+  "pointsWithDpsAsString": [
+   {
+    "x": "198.0.dp",
+    "y": "409.0.dp"
+   },
+   {
+    "x": "167.0.dp",
+    "y": "317.0.dp"
+   },
+   {
+    "x": "70.0.dp",
+    "y": "246.0.dp"
+   },
+   {
+    "x": "191.0.dp",
+    "y": "98.0.dp"
+   },
+   {
+    "x": "326.0.dp",
+    "y": "134.0.dp"
+   },
+   {
+    "x": "317.0.dp",
+    "y": "336.0.dp"
+   }
+  ]
+ },
+ "street": "Laimer Bahnhof",
+ "streetNumber": "34",
+ "city": "München",
+ "postalCode": "87456",
+ "note": "asdf"
+}

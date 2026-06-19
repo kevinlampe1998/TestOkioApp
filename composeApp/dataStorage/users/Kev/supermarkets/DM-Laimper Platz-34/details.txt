@@ -1,0 +1,30 @@
+{
+ "id": "875798a7-7ec6-4688-9eb8-5cd9488f30fd",
+ "name": "DM",
+ "polygonWithDpsAsString": {
+  "id": "7fb71022-355d-49ad-a170-85c091b5390d",
+  "pointsWithDpsAsString": [
+   {
+    "x": "82.0.dp",
+    "y": "447.0.dp"
+   },
+   {
+    "x": "91.0.dp",
+    "y": "132.0.dp"
+   },
+   {
+    "x": "336.0.dp",
+    "y": "142.0.dp"
+   },
+   {
+    "x": "323.0.dp",
+    "y": "482.0.dp"
+   }
+  ]
+ },
+ "street": "Laimper Platz",
+ "streetNumber": "34",
+ "city": "München",
+ "postalCode": "87643",
+ "note": "wqert"
+}

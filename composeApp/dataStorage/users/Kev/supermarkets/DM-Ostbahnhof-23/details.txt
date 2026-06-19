@@ -1,0 +1,42 @@
+{
+ "id": "16dc2072-f344-4f48-9154-66a5266513c1",
+ "name": "DM",
+ "polygonWithDpsAsString": {
+  "id": "1bd36ead-8d05-4d58-b657-e02bdb7cc2ff",
+  "pointsWithDpsAsString": [
+   {
+    "x": "274.0.dp",
+    "y": "431.0.dp"
+   },
+   {
+    "x": "61.0.dp",
+    "y": "375.0.dp"
+   },
+   {
+    "x": "52.0.dp",
+    "y": "149.0.dp"
+   },
+   {
+    "x": "118.075.dp",
+    "y": "96.1.dp"
+   },
+   {
+    "x": "221.075.dp",
+    "y": "103.1.dp"
+   },
+   {
+    "x": "290.075.dp",
+    "y": "195.1.dp"
+   },
+   {
+    "x": "337.125.dp",
+    "y": "301.0.dp"
+   }
+  ]
+ },
+ "street": "Ostbahnhof",
+ "streetNumber": "23",
+ "city": "München",
+ "postalCode": "87654",
+ "note": "asdf"
+}

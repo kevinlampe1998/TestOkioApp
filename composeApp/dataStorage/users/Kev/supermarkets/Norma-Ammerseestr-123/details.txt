@@ -1,0 +1,30 @@
+{
+ "id": "75bf221d-6d96-4d75-83bd-f9379fe49244",
+ "name": "Norma",
+ "polygonWithDpsAsString": {
+  "id": "bafb481d-b107-4781-86c9-5c66dc3c3bdd",
+  "pointsWithDpsAsString": [
+   {
+    "x": "34.0.dp",
+    "y": "445.875.dp"
+   },
+   {
+    "x": "40.0.dp",
+    "y": "45.875.dp"
+   },
+   {
+    "x": "389.0.dp",
+    "y": "38.875.dp"
+   },
+   {
+    "x": "385.0.dp",
+    "y": "451.875.dp"
+   }
+  ]
+ },
+ "street": "Ammerseestr",
+ "streetNumber": "123",
+ "city": "MUC",
+ "postalCode": "91232",
+ "note": "ist schon ok"
+}

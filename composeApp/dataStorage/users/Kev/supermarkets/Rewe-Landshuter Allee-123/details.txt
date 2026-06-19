@@ -1,0 +1,13 @@
+{
+ "id": "46f308d9-4c47-4ce0-8f2d-23c2911e6c24",
+ "name": "Rewe",
+ "polygonWithDpsAsString": {
+  "id": "60020cc0-a178-4fbb-ba85-da2b0056289b",
+  "pointsWithDpsAsString": []
+ },
+ "street": "Landshuter Allee",
+ "streetNumber": "123",
+ "city": "München",
+ "postalCode": "87645",
+ "note": "abc"
+}
